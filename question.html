@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti Fer <3</title>
+  <link rel="stylesheet" href="question.css" />
+  <link rel="icon" href="img/heart-fly.ico" />
+</head>
+<body>
+  <!-- Fondo de video o imagen -->
+  <img src="img/fondof1.jpg" alt="Fondo romántico" class="video-bg" />
+  <div class="overlay"></div>
+
+  <!-- Audio de fondo -->
+  <audio id="bg-music" autoplay loop>
+    <source src="img/Te regalo.MP3" type="audio/mpeg">
+  </audio>
+
+  <!-- Tarjeta central -->
+  <div class="card">
+    <h1>¿Aceptas compartir conmigo el día más romántico del año?</h1>
+    <h6>¿Si me permites ser tu san valentin?</h6>
+
+    <div class="btns">
+      <button class="si" onclick="window.location.href='sorpresa.html'">Sí🥺</button>
+      <button class="no" onmouseover="moverNo()">No</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    window.addEventListener("load", () => { 
+      document.body.classList.add("loaded");
+    });
+
+    function moverNo() {
+      const btn = document.querySelector(".no");
+      btn.style.position = "absolute";
+      btn.style.top = Math.random() * 80 + "%";
+      btn.style.left = Math.random() * 80 + "%";
+    }
+  </script>
+</body>
+</html>

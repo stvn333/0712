@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para ti Fer <3 </title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="img/heart-fly.ico" />
+  </head>
+
+  <body>
+
+        <!-- 🎬 INTRO 1 -->
+      <div id="intro1" class="intro-screen">
+        <h1>Hola guapa...💖</h1>
+      </div>
+
+      <!-- 🎬 INTRO 2 -->
+      <div id="intro2" class="intro-screen hidden">
+        <h1>Con cariño, espero te guste🥹</h1>
+        <img src="img/2fb58d5e7c62f4ac93d0783796042b51.png" alt="Miau" />
+        
+      </div>
+
+      <!-- 🎵 Música -->
+      <audio id="bg-music" loop>
+        <source src="img/Wanda Nara (Bizarrap Remix)_spotdown.org.mp3" type="audio/mpeg">
+      </audio>
+
+      <!-- CONTENIDO ORIGINAL -->
+      <div class="back-video">
+        <img src="img/fondof3.jpg" alt="Miau" class="bg-img" />
+      </div>
+
+      <div id="st-valentine">
+        <img src="img/gatito.png" alt="Miau" />
+        <br />
+        <h1>TENGO ALGO IMPORTANTE QUE PREGUNTARTE</h1>
+        <br />
+        <h3>Presiona cualquier tecla para comenzar...</h3>
+        <br /><br /><br />
+        <div class="heart"></div>
+      </div>
+      <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const intro1 = document.getElementById("intro1");
+  const intro2 = document.getElementById("intro2");
+  const music = document.getElementById("bg-music");
+
+  // INTRO 1
+  intro1.addEventListener("click", () => {
+    music.play();
+    intro1.classList.add("hidden");
+
+    setTimeout(() => {
+      intro2.classList.remove("hidden");
+    }, 400);
+  });
+
+  // INTRO 2
+  intro2.addEventListener("click", () => {
+    intro2.classList.add("hidden");
+  });
+
+  // TECLA PARA IR A QUESTION.HTML
+  document.addEventListener("keydown", function (e) {
+    if (e.repeat) return;
+
+    // Solo funciona cuando ya no están las intros
+    if (intro2.classList.contains("hidden")) {
+      document.body.classList.add("fade-out");
+
+      setTimeout(() => {
+        window.location.href = "question.html";
+      }, 600);
+    }
+  });
+
+});
+</script>
+
+  </body>
+</html>

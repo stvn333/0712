@@ -1,0 +1,64 @@
+/* ===== Body y Fondo ===== */
+body { 
+    margin: 0; 
+    font-family: 'Quicksand', sans-serif; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    color: rgb(0, 0, 0); /* Texto oscuro sobre el fondo */
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000000 70%); 
+    animation: fadeIn 1.5s ease-in-out;
+    overflow: hidden;
+}
+
+/* ===== Contenedor centrado ===== */
+.container { 
+    text-align: center; 
+    padding: 20px;
+}
+
+/* ===== Titulares ===== */
+h1 { 
+    font-family: 'Playfair Display', serif; 
+    font-size: 3rem; 
+    margin-bottom: 30px; 
+    letter-spacing: 2px; 
+    color: white;
+}
+
+h6 {
+    font-size: 1rem;
+    margin: 5px 0;
+    color: #ddd;
+}
+
+/* ===== Video / Iframe de YouTube ===== */
+.video {
+    width: 90%;       /* ancho relativo al contenedor */
+    max-width: 1500px; /* más ancho máximo */
+    height: 0;
+    padding-bottom: 56.25%; /* mantiene 16:9 */
+    position: relative;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255,255,255,0.05), 0 30px 80px rgba(0,0,0,0.9);
+    overflow: hidden;
+    margin: 30px auto;
+}
+
+/* Iframe dentro del contenedor .video */
+.video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 20px;
+}
+
+/* ===== Animación fadeIn ===== */
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(20px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
